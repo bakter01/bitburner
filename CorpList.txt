@@ -1,0 +1,41 @@
+ECorp
+
+MegaCorp
+
+KuaiGong International
+
+Four Sigma
+
+NWO
+
+Blade Industries
+
+OmniTek Incorporated
+
+Bachman & Associates
+
+Clarke Incorporated
+
+Fulcrum Secret Technologies (Itt a reputációs követelmény 250 000, ráadásul a cég saját szerverén, a fulcrumassets-en egy backdoor-t is telepítened kell a frakció feloldásához).
+
+1. Tisztán Hackingre és Hacknetre szakosodott:
+Fulcrum Secret Technologies: A hackerek szent grálja. A legdurvább Hacking stat boostokat adó augmentációkat (és magát a FulcrumPowershot augmentációt) itt találod. (Ezért is kéri a 250k reputációt meg a backdooros belépőt).
+
+2. Hacking és Scriptelés / Komplex adatelemzés (Hacking + némi Charisma):
+Four Sigma: Kiváló Hacking és Gyakorlati/Server augmentációk.
+
+ECorp & MegaCorp: A játék két legnagyobb gazdasági óriása. Hatalmas Hacking szorzókat, valamint a cégműködtetéshez (Bladeburner / Corporation) szükséges statokat adnak.
+
+3. Combat (Harc, Ügyesség, Védelem) fókuszú:
+KuaiGong International: Erősen Combat (Strength, Defense, Dexterity, Agility) fókuszú cég, a fizikai harci augmentációk egyik legjobb lelőhelye.
+
+Blade Industries: Szintén a Combat és a fizikai statok növelésére specializálódott, különösen hasznos Bladeburner küldetésekhez.
+
+4. Charisma, Cégek és Társadalmi/Vezetői statok:
+Bachman & Associates: Erősen Charisma és cégvezetés/befolyás fókuszú, de rengeteg általános hacking augmentációt is ad.
+
+Clarke Incorporated & NWO: Vegyes, de inkább a Charisma és a vállalati előmenetel/kiberbiztonság vonalon mozognak.
+
+OmniTek Incorporated: Kiegyensúlyozottabb, de a pénzügyi és kereskedelmi jellegű statokat (és a Hacknetet is érintő kisebb bónuszokat) támogatja.
+
+Összegzésként: Ha a BitNode-od jellegéből adódóan elsősorban a Hackingre gyúrsz, akkor a Fulcrum, az ECorp és a MegaCorp a legfontosabb célpontok; ha pedig harcolni vagy cégekkel/Bladeburnermóddal akarsz foglalkozni, akkor a KuaiGong és a Blade Industries lesz a te helyed.
