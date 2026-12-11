@@ -42,12 +42,17 @@ export async function main(ns) {
 
     // 3. Végigmegyünk az összes megtalált szerveren
     for (const server of servers) {
+        if (server.startsWith("hacknet-")) {
+            continue;
+        }
+
         // Ha nem a home és nincs root jogunk, megpróbáljuk feltörni
         if (server !== "home" && !ns.hasRootAccess(server)) {
-            let portsNeeded = ns.getServerNumPortRequired(server);
+            const serverInfo = ns.getServer(server);
+            let portsNeeded = serverInfo.numOpenPortsRequired;
             let openPorts = 0;
 
-            if (ns.fileExists("BrumpsPortHack.exe", "home")) { ns.brutessh(server); openPorts++; }
+            if (ns.fileExists("BruteSSH.exe", "home")) { ns.brutessh(server); openPorts++; }
             if (ns.fileExists("FTPCrack.exe", "home")) { ns.ftpcrack(server); openPorts++; }
             if (ns.fileExists("relaySMTP.exe", "home")) { ns.relaysmtp(server); openPorts++; }
             if (ns.fileExists("HTTPWorm.exe", "home")) { ns.httpworm(server); openPorts++; }
